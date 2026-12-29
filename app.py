@@ -6,10 +6,6 @@ app = Flask(__name__)
 def home():
   return "Home Page"
 
-@app.route("/users")
-def users():
-  return "All Users Page"
-
 @app.route("/user/<user>")
 def user(user):
   return f"User Page For: {user}"
